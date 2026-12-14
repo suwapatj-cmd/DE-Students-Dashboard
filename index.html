@@ -1,14 +1,120 @@
+
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=https://script.google.com/a/macros/phuket.psu.ac.th/s/AKfycbyxBeh6DN2t-rsncfM77-v_XcnkNCc6TPUEWjm7jrCRrpt-p42e5oH5JHbzWnf_VzFQ/exec">
-  <title>DE-DBiz Students Dashboard</title>
-  <script>
-    window.location.href = "https://script.google.com/a/macros/phuket.psu.ac.th/s/AKfycbyxBeh6DN2t-rsncfM77-v_XcnkNCc6TPUEWjm7jrCRrpt-p42e5oH5JHbzWnf_VzFQ/exec";
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DE-DBiz Students Dashboard</title>
+<style>
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f6fc;
+  color:#26324a;
+}
+header {
+  background:linear-gradient(120deg,#263b83,#5146c8);
+  color:white;
+  padding:45px 20px;
+  text-align:center;
+}
+header h1 {margin:0 0 12px}
+header p {margin:0;color:#e1e5ff}
+.container {
+  max-width:1050px;
+  margin:35px auto;
+  padding:15px;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+.card {
+  background:white;
+  padding:27px;
+  border-radius:15px;
+  box-shadow:0 4px 15px #0000000b;
+  text-decoration:none;
+  color:#26324a;
+  border:1px solid #e8eaf2;
+  transition:.2s;
+}
+.card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 7px 20px #00000015;
+}
+.number {
+  color:#5146c8;
+  font-size:13px;
+  font-weight:bold;
+}
+h3 {margin:12px 0}
+.card p {
+  color:#788197;
+  font-size:13px;
+}
+footer {
+  text-align:center;
+  color:#9299a9;
+  padding:25px;
+  font-size:12px;
+}
+@media(max-width:600px) {
+  .grid {grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
-  <p style="text-align: center; margin-top: 50px; font-family: sans-serif;">กำลังนำคุณไปยัง DE-DBiz Students Dashboard...</p>
+
+<header>
+  <h1>DE-DBiz Students Dashboard</h1>
+  <p>College of Computing | Data Analytics & Performance</p>
+</header>
+
+<div class="container">
+  <div class="grid">
+
+    <a class="card"
+    href="https://script.google.com/macros/s/AKfycbznCz3F4_fO2pa6BLzod5S3RPOl5K2OHWGtBOqWhQ0exCUIOacRmKjx6gIXJ2PuSpis/exec"
+    target="_blank">
+      <span class="number">DASHBOARD 01</span>
+      <h3>DE Students: Status & Graduation</h3>
+      <p>Student Status and Graduation Overview</p>
+      <b>View Dashboard →</b>
+    </a>
+
+    <a class="card"
+    href="https://script.google.com/a/macros/phuket.psu.ac.th/s/AKfycbxt2chOlkDyWPqdF3RgYfxUMr5hc0zHYTBEN1Q7DIim7xfkWyBmOA9i7LZQkq7iRLiS8A/exec"
+    target="_blank">
+      <span class="number">DASHBOARD 02</span>
+      <h3>Competitions & Awards</h3>
+      <p>Student Competitions and Awards Overview</p>
+      <b>View Dashboard →</b>
+    </a>
+
+    <a class="card"
+    href="https://script.google.com/macros/s/AKfycbyHNaO2iUXHHAfxYSrBtn7yhOVAfAQ7arxOCQiaDbDMVAJk9VCG5JnN3yrkPc4dQmnQ/exec"
+    target="_blank">
+      <span class="number">DASHBOARD 03</span>
+      <h3>Training Participation Dashboard</h3>
+      <p>Lecturer & Support Staff Training Activities</p>
+      <b>View Dashboard →</b>
+    </a>
+
+    <a class="card" href="staff.html">
+      <span class="number">DASHBOARD 04</span>
+      <h3>Staff Development & Training</h3>
+      <p>Support Staff Professional Development Overview</p>
+      <b>View Dashboard →</b>
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  College of Computing | DE-DBiz Dashboard
+</footer>
+
 </body>
 </html>
